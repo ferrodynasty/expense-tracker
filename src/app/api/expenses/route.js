@@ -3,7 +3,7 @@ import connectDB from "@/lib/db";
 import Expense from "@/models/Expense";
 
 function isDatabaseConnectionError(error) {
-  return ["MongoServerSelectionError", "MongoNetworkError", "MongoNetworkTimeoutError"]
+  return ["MongooseServerSelectionError", "MongoServerSelectionError", "MongoNetworkError", "MongoNetworkTimeoutError"]
     .includes(error.name);
 }
 
