@@ -9,15 +9,22 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "chart.js": "^4.6.3",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.3",
     "next": "16.5.1",
     "react": "19.3.1",
+    "react-chartjs-2": "^6.0.0",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@next/swc-wasm-nodejs": "^16.5.1",
+    "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/turbopack": "4.3.3",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
+    "postcss": "^8.5.34",
     "tailwindcss": "4.3.3"
   }
 }
